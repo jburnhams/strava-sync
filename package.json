@@ -36,7 +36,7 @@
     "@vitest/coverage-v8": "^4.0.8",
     "better-sqlite3": "^12.4.6",
     "jsdom": "^27.1.0",
-    "miniflare": "^4.20251105.0",
+    "miniflare": "^5.20261217.1",
     "sharp": "^0.35.6",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3",
