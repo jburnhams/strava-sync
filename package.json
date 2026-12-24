@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=22.12.0"
   },
   "scripts": {
     "build": "npm run build:frontend",
@@ -23,25 +23,25 @@
   "dependencies": {
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.7",
+    "react-router-dom": "^7.18.8",
     "recharts": "^3.11.3"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20251109.0",
-    "@testing-library/jest-dom": "^6.9.1",
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^5.1.0",
-    "@vitest/coverage-v8": "^4.0.8",
-    "better-sqlite3": "^12.4.6",
-    "jsdom": "^27.1.0",
-    "miniflare": "^4.20251105.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "better-sqlite3": "^13.2.0",
+    "jsdom": "31.2.0",
+    "miniflare": "^5.20261217.1",
     "sharp": "^0.35.6",
     "ts-node": "^10.9.2",
-    "typescript": "^5.9.3",
-    "vite": "^7.2.2",
-    "vitest": "^4.0.8",
-    "wrangler": "^3.105.1"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.176.2"
   }
 }
